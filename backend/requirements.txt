@@ -1,0 +1,14 @@
+# Tout le poste de travail : API, base, tests et scripts.
+# Installation :  pip install -r backend/requirements.txt
+#
+# Pour l'API seule (mise en ligne) : backend/requirements-api.txt.
+
+-r requirements-api.txt
+-r requirements-database.txt
+
+# Tests (httpx sert au client d'essai de FastAPI).
+pytest==9.2.0
+httpx==0.28.1
+
+# Lecture et écriture de classeurs Excel ; jamais utilisé par l'API.
+openpyxl==3.1.5

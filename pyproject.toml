@@ -1,0 +1,11 @@
+[project]
+name = "metabolik"
+version = "1.0"
+description = "Metabolisme matiere d'un quartier : stocks (t) et flux annuels (t/an)"
+# Le moteur exige Python 3.10 ou plus (dataclasses avec slots) ; le .venv utilise 3.12.
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["."]
+addopts = "-q"

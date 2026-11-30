@@ -1,0 +1,6 @@
+# Engendrés par preparer.sh et par pywrangler : jamais dans Git.
+src/backend/
+python_modules/
+.venv-workers/
+.wrangler/
+pylock.toml

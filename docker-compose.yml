@@ -1,0 +1,30 @@
+# La base des quartiers de reference (etape 5 du plan base de donnees et API).
+#
+#   docker compose up -d      demarre PostgreSQL en arriere-plan
+#   docker compose down       l'arrete (les donnees restent dans le volume)
+#   docker compose down -v    l'arrete ET efface les donnees (on peut tout
+#                             reimporter : python -m backend.app.database.import_references)
+#
+# Le mot de passe ci-dessous ne sert qu'a la base locale du Mac, joignable
+# seulement depuis le Mac lui-meme (127.0.0.1). La base en ligne (etape 7)
+# aura son propre mot de passe, jamais ecrit dans le depot.
+
+services:
+  database:
+    image: postgres:17.6
+    environment:
+      POSTGRES_USER: metabolisme
+      POSTGRES_PASSWORD: metabolisme-local
+      POSTGRES_DB: metabolisme
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - reference-districts:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U metabolisme -d metabolisme"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  reference-districts:

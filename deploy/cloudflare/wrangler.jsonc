@@ -1,0 +1,37 @@
+// Mise en ligne sur Cloudflare : la page ET l'API, à la même adresse.
+//
+// Un seul « Worker » :
+//   - /api/... : l'API Python (FastAPI sous Pyodide), point d'entrée src/entry.py ;
+//   - tout le reste : la page construite par Vite (frontend/dist), servie telle quelle ;
+//     une adresse inconnue rend index.html (application d'une seule page).
+// Mode d'emploi : README.md de ce dossier.
+{
+  "name": "metabolik",
+  "main": "src/entry.py",
+  "compatibility_date": "2026-11-27",
+  "compatibility_flags": ["python_workers"],
+
+  // Le site répond à une adresse « workers.dev » de votre compte Cloudflare. Pour votre propre
+  // nom de domaine, ajoutez  "routes": [{ "pattern": "exemple.org", "custom_domain": true }],
+  // et passez "workers_dev" à false : cette adresse contournerait une règle de limite de
+  // demandes posée sur le domaine.
+  "workers_dev": true,
+  "preview_urls": false,
+
+  // Le moteur lit backend/scientific/data/reference_districts.json : sans cette règle,
+  // Cloudflare n'emporte que les fichiers .py et l'API ne trouve pas les quartiers d'exemple.
+  "rules": [{ "type": "Data", "globs": ["**/*.json"], "fallthrough": true }],
+
+  "assets": {
+    "directory": "../../frontend/dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+
+  // Aucun journal des demandes chez Cloudflare (ni adresse IP, ni contenu).
+  "observability": { "enabled": false },
+
+  // Plafond de temps de calcul par demande. Ce réglage et le temps de calcul de l'API demandent
+  // l'offre payante de Cloudflare (l'offre gratuite limite une demande à 10 ms).
+  "limits": { "cpu_ms": 2000 }
+}

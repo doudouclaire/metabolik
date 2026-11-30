@@ -1,0 +1,14 @@
+# Paquets Python de l'API sous Cloudflare : les mêmes versions que backend/requirements-api.txt
+# (un test le vérifie : backend/tests/test_cloudflare_deploy.py). uvicorn n'y est pas :
+# Cloudflare fait lui-même le serveur.
+[project]
+name = "metabolik"
+version = "1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic==2.12.5",
+    "fastapi==0.162.6",
+]
+
+[dependency-groups]
+dev = ["workers-py", "workers-runtime-sdk"]

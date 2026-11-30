@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+
+# Environnement : jamais de secret dans le depot
+.env
+
+# macOS
+.DS_Store
+
+# Fichiers temporaires de tableur
+~$*
+.~lock.*

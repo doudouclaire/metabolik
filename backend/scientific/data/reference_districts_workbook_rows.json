@@ -1,0 +1,166 @@
+{
+ "format": "metabolik-reference-districts-workbook-rows",
+ "format_version": 1,
+ "districts": {
+  "noisy_champ": [
+   {
+    "row": 9,
+    "label": "Floor area collective housing haussmanian buildings and equivalent (m2)",
+    "status": "explicit_zero",
+    "number": 0.0,
+    "unit": "",
+    "number_in_workbook": 0.0,
+    "source": "Not on site",
+    "comment": "",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": "2"
+   },
+   {
+    "row": 10,
+    "label": "Floor area collective housing post-1920 buildings (m2)",
+    "status": "declared",
+    "number": 150246.0,
+    "unit": "",
+    "number_in_workbook": 150246.0,
+    "source": "BD Emprise bâtie métropole du Grand Paris  APUR + BD Topo (batiment)",
+    "comment": "26359*5,7 (average 5,7 floors)",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": "2"
+   },
+   {
+    "row": 11,
+    "label": "Floor area individual housing post-1920 buildings (m2) ",
+    "status": "declared",
+    "number": 75127.0,
+    "unit": "",
+    "number_in_workbook": 75127.0,
+    "source": "BD Emprise bâtie métropole du Grand Paris  APUR + BD Topo (batiment)",
+    "comment": "62606*1,2 (average 1,2 floors)",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": "2"
+   },
+   {
+    "row": 14,
+    "label": "Floor area commercial and public haussmanian buildings and equivalent (m2)",
+    "status": "explicit_zero",
+    "number": 0.0,
+    "unit": "",
+    "number_in_workbook": 0.0,
+    "source": "Not on site",
+    "comment": "",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": "2"
+   },
+   {
+    "row": 15,
+    "label": "Floor area commercial and public post-1920 buildings (m2)",
+    "status": "declared",
+    "number": 27013.0,
+    "unit": "",
+    "number_in_workbook": 27013.0,
+    "source": "BD Emprise bâtie métropole du Grand Paris  APUR + BD Topo (batiment)",
+    "comment": "25246*1,07 (average 1, 07 floors)",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": "2"
+   },
+   {
+    "row": 18,
+    "label": "Floor area industrial post-1920 building (m2)",
+    "status": "declared",
+    "number": 39359.0,
+    "unit": "",
+    "number_in_workbook": 39359.0,
+    "source": "BD Emprise bâtie métropole du Grand Paris  APUR + BD Topo (batiment)",
+    "comment": "",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": "2"
+   }
+  ],
+  "republique": [
+   {
+    "row": 9,
+    "label": "Floor area collective housing haussmanian buildings and equivalent (m2)",
+    "status": "declared",
+    "number": 393080.0,
+    "unit": "",
+    "number_in_workbook": 393080.0,
+    "source": "BD Emprise bâtie APUR",
+    "comment": "",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": "2"
+   },
+   {
+    "row": 10,
+    "label": "Floor area collective housing post-1920 buildings (m2)",
+    "status": "declared",
+    "number": 50890.0,
+    "unit": "",
+    "number_in_workbook": 50890.0,
+    "source": "BD Emprise bâtie APUR",
+    "comment": "",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": "2"
+   },
+   {
+    "row": 11,
+    "label": "Floor area individual housing post-1920 buildings (m2) ",
+    "status": "declared",
+    "number": 0.0,
+    "unit": "",
+    "number_in_workbook": 0.0,
+    "source": "BD Emprise bâtie APUR",
+    "comment": "",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": ""
+   },
+   {
+    "row": 14,
+    "label": "Floor area commercial and public haussmanian buildings and equivalent (m2)",
+    "status": "declared",
+    "number": 82635.0,
+    "unit": "",
+    "number_in_workbook": 82635.0,
+    "source": "BD Emprise bâtie APUR + BD TOPO IGN + google map",
+    "comment": "",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": "2"
+   },
+   {
+    "row": 15,
+    "label": "Floor area commercial and public post-1920 buildings (m2)",
+    "status": "declared",
+    "number": 63488.0,
+    "unit": "",
+    "number_in_workbook": 63488.0,
+    "source": "BD Emprise bâtie APUR + BD TOPO IGN",
+    "comment": "",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": "2"
+   },
+   {
+    "row": 18,
+    "label": "Floor area industrial post-1920 building (m2)",
+    "status": "declared",
+    "number": 0.0,
+    "unit": "",
+    "number_in_workbook": 0.0,
+    "source": "BD Emprise bâtie APUR",
+    "comment": "",
+    "period": "",
+    "estimation_method": "",
+    "code_data_type": ""
+   }
+  ]
+ }
+}

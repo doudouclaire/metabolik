@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "metabolik: a district material metabolism calculator"
+type: software
+version: "1.0"
+authors:
+  - family-names: Doussard
+    given-names: Claire
+url: "https://metabolik.net"
+license: PolyForm-Noncommercial-1.0.0
+abstract: >-
+  Web calculator for the material metabolism of a district: material stocks (tonnes),
+  annual flows (tonnes per year), scenarios and Sankey diagram.
+keywords:
+  - urban metabolism
+  - material flow analysis
+  - material stocks
+  - Sankey diagram
+references:
+  - type: article
+    title: >-
+      Urban metabolisms in context: A socio-material comparison of American and French
+      urban and suburban communities
+    authors:
+      - family-names: Doussard
+        given-names: C.
+      - family-names: Kar
+        given-names: P.
+      - family-names: Detavernier
+        given-names: Pauline
+      - family-names: Rowe
+        given-names: P. G.
+    journal: "Environment and Planning B: Urban Analytics and City Science"
+    year: 2026
+    volume: 53
+    issue: "5"
+    start: 967
+    end: 985
+    doi: "10.1177/23998083251351373"

@@ -1,0 +1,6 @@
+# La base des quartiers de reference (etape 5) : PostgreSQL lance par docker-compose.yml,
+# tables creees par Alembic. L'API n'en a pas besoin : aucune route ne touche la base.
+
+sqlalchemy==2.1.8
+alembic==1.20.1
+psycopg[binary]==3.3.9

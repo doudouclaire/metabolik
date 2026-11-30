@@ -1,0 +1,18 @@
+# En-têtes de sécurité de la page (audit du 24 novembre 2026, point 33), lus par Cloudflare (Workers
+# Static Assets, deploy/cloudflare/). Vite recopie ce fichier tel quel dans dist/. Ils ne
+# s'appliquent qu'aux fichiers de la page, pas aux réponses de l'API (/api/...).
+#
+# Politique de contenu (CSP, 27 novembre 2026) : la page ne charge que ses propres fichiers ;
+# l'API est à la même adresse (/api) ; exceptions :
+#   - img-src data: : le Sankey est affiché comme une image intégrée (sankeyApi.ts) ;
+#   - font-src data: : Vite intègre dans la feuille de style les plus petits fichiers de police ;
+#   - static.cloudflareinsights.com et cloudflareinsights.com : les statistiques (analytics.ts),
+#     adresses données par la documentation de Cloudflare Web Analytics.
+# Si la page charge un jour autre chose (police, image, autre adresse d'API), l'ajouter ici,
+# sinon le navigateur le bloquera.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; img-src 'self' data:; style-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()

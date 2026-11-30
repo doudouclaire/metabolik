@@ -1,0 +1,37 @@
+/* Styles de base : piste A « l'atelier » (20 novembre 2026), inspirée de clairedoussard.com.
+   Fond blanc, bandeau gris clair en haut, gros titres noirs serrés, intertitres orange, menu en
+   petites capitales. Les couleurs du Sankey et des diagrammes ne changent pas. */
+:root {
+  color-scheme: light dark;
+  --text: #111111;
+  --muted: #5c5f66;
+  --surface: #ffffff;
+  --band: #f0f0f2;
+  --border: #dcdce0;
+  --error: #b42318;
+  --accent: #b85a22;
+  font-family: 'Hanken Grotesk', 'Helvetica Neue', Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--surface);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #f1f1f3;
+    --muted: #a4a8b0;
+    --surface: #0f1115;
+    --band: #181b21;
+    --border: #353a43;
+    --error: #ff7b72;
+    --accent: #f09a52;
+  }
+}
+
+body {
+  margin: 0;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+}

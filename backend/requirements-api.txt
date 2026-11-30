@@ -1,0 +1,10 @@
+# Ce qu'il faut pour faire tourner l'API en ligne, et rien d'autre (audit du 24 novembre 2026,
+# point 31). Le moteur (backend/scientific/) n'utilise que la bibliotheque standard de Python.
+# Python 3.10 ou plus.
+#
+#   pip install -r backend/requirements-api.txt
+#   uvicorn backend.app.main:app --host 0.0.0.0 --port 8000 --no-access-log
+
+pydantic==2.12.5
+fastapi==0.162.6
+uvicorn==0.54.0
