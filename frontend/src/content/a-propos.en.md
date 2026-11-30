@@ -25,13 +25,13 @@ All the data and sources used in this calculator can be downloaded in Excel form
 
 ## Source code
 
-The calculator's code is published on GitHub: [link to be added when the project is public].
+The calculator's code is published on GitHub: [https://github.com/doudouclaire/metabolik](https://github.com/doudouclaire/metabolik).
 
 ## Citing the calculator
 
 To cite the calculator in a scientific publication (APA format, 7th edition):
 
-Doussard, C. (2026). *metabolik: a district material metabolism calculator* (Version 1.0) [Computer software]. https://metabolik.net
+Doussard, C. (2026). *metabolik: a district material metabolism calculator* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24684817
 
 For work that builds on the method, please also cite the article above.
 

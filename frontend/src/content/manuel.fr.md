@@ -96,6 +96,15 @@ L'onglet **Comparer** apparaît dès qu'il y a un scénario. Il montre, pour les
 
 Chaque bande est un flux de matière : plus elle est épaisse, plus le tonnage est grand, avec la même échelle pour tout le diagramme. La lecture va **des matières premières, à gauche, au traitement des déchets, à droite**. Dans la page, les noms sont abrégés ; la clé des abréviations est en bas du dessin. Un clic sur le dessin, ou sur la loupe, l'agrandit ; un second clic l'affiche à taille réelle, et vous le déplacez en le faisant glisser.
 
+## Export des résultats
+
+Deux exports sont possibles pour les quartiers partis d'un quartier vide.
+
+- **Rapport PDF** (bouton à droite des onglets) : la fenêtre d'impression de votre navigateur s'ouvre ; choisissez « Enregistrer au format PDF », sur papier A4. Le rapport réunit les valeurs saisies pour votre quartier, les paramètres de référence que vous avez modifiés, les totaux et le Sankey de l'existant et de chaque scénario, les comparaisons et les analyses complémentaires. Il est rédigé dans la langue affichée.
+- **Sankey au format SVG** (bouton « SVG » de chaque diagramme) : une image vectorielle, que vous pouvez agrandir sans perte de qualité et retoucher dans un logiciel de dessin.
+
+Les fichiers sont préparés pour vous, dans votre navigateur. Le calculateur n'enregistre pas votre étude : exportez vos résultats avant de fermer ou de recharger la page.
+
 ## Questions fréquentes
 
 **Pourquoi mon quartier est-il « non calculable » ?**
@@ -113,3 +122,7 @@ Un zéro est une information (« il n'y en a pas ») ; une boîte vide est une a
 **Les valeurs de référence sont-elles celles de mon quartier ?**
 
 Non : ce sont des valeurs régionales et de la littérature, préremplies d'après Noisy-Champs et République. Remplacez-les si vous avez mieux.
+
+**Pourquoi ne puis-je pas télécharger de rapport avec les données de République et de Noisy-Champs ?**
+
+Ces deux quartiers sont des exemples, issus de l'article scientifique (voir *À propos*) : ils servent à découvrir le calculateur. L'export (rapport PDF et Sankey SVG) est réservé à vos propres études. Il reste bloqué pour toute étude commencée à partir de ces deux exemples. Pour exporter vos résultats, cliquez sur « Partir d'un quartier vide » et saisissez vos données.

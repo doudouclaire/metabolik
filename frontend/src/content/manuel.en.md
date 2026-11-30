@@ -98,6 +98,15 @@ The **Compare** tab appears as soon as there is a scenario. For stocks, then for
 
 Each band is a flow of material: the thicker it is, the larger the tonnage, on the same scale for the whole diagram. It reads **from raw materials, on the left, to waste treatment, on the right**. A click on the drawing, or on the magnifying glass, enlarges it; a second click shows it at actual size, and you can move it by dragging.
 
+## Exporting results
+
+Two exports are available for districts started from an empty district.
+
+- **PDF report** (button to the right of the tabs): your browser's print window opens; choose “Save as PDF”, on A4 paper. The report gathers the values entered for your district, the reference parameters you have changed, the totals and the Sankey diagram of the existing district and of each scenario, the comparisons and the additional analyses. It is written in the language displayed.
+- **Sankey diagram in SVG format** (“SVG” button on each diagram): a vector image, which you can enlarge without loss of quality and edit in drawing software.
+
+The files are prepared for you, in your browser. The calculator does not save your study: export your results before closing or reloading the page.
+
 ## Frequently asked questions
 
 **Why is my district “not computable”?**
@@ -115,3 +124,7 @@ A zero is information (“there is none”); an empty box is an absence of infor
 **Are the reference values those of my district?**
 
 No: they are regional and literature values, prefilled from Noisy-Champs and République. Replace them if you have better ones.
+
+**Why can't I download a report with the République and Noisy-Champs data?**
+
+These two districts are examples, taken from the scientific article (see *About*): they are there to help you discover the calculator. Exporting (PDF report and SVG Sankey diagrams) is reserved for your own studies. It remains blocked for any study started from these two examples. To export your results, click “Start from an empty district” and enter your data.

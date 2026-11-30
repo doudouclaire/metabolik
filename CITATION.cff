@@ -2,10 +2,12 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "metabolik: a district material metabolism calculator"
 type: software
-version: "1.0"
+version: "1.0.1"
 authors:
   - family-names: Doussard
     given-names: Claire
+doi: "10.5281/zenodo.24684817"
+repository-code: "https://github.com/doudouclaire/metabolik"
 url: "https://metabolik.net"
 license: PolyForm-Noncommercial-1.0.0
 abstract: >-

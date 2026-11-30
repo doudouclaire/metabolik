@@ -78,8 +78,11 @@ available as Excel workbooks in French and English, in `frontend/public/`.
 
 ## How to cite
 
-Doussard, C. (2026). *metabolik: a district material metabolism calculator* (Version 1.0)
-[Computer software]. <https://metabolik.net>
+Doussard, C. (2026). *metabolik: a district material metabolism calculator* (Version 1.0.1)
+[Computer software]. Zenodo. <https://doi.org/10.5281/zenodo.24684817>
+
+Source code: <https://github.com/doudouclaire/metabolik>. The DOI above covers all versions of
+the software and leads to the latest one.
 
 For work that builds on the method, please also cite the article:
 
